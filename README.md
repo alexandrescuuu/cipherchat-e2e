@@ -1,9 +1,12 @@
 # CipherChat E2E
 
-![Python](https://shields.io)
-![Key Exchange](https://shields.io)
-![KDF](https://shields.io)
-![Encryption](https://shields.io)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+![Key Exchange](https://img.shields.io/badge/Key_Exchange-Diffie--Hellman-blue?style=for-the-badge)
+
+![KDF](https://img.shields.io/badge/KDF-PBKDF2-purple?style=for-the-badge)
+
+![Encryption](https://img.shields.io/badge/Encryption-AES--256-green?style=for-the-badge)
 
 A zero-trust, end-to-end encrypted terminal chat system built on Python `asyncio`. The central relay server routes opaque ciphertext frames and public keys without ever having access to plaintext messages or session secrets.
 
